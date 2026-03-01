@@ -1,0 +1,3 @@
+30 Full-Time nurses, numbered 101, 102, ... 130
+16 Part-Time nurses, numbered 301, 302, ... 316. The first 8 only work part-time in the first 6 months, and the remaining 8 only work part-time in the last 6 months.
+The patient ID consists of the type + number, such as ESS0001. When a patient leaves, their ID becomes vacant randomly. For newly admitted patients, if there is a vacant ID, they will take it; if there are no vacant IDs, the number will sequentially increase.
